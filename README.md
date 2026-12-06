@@ -1,4 +1,4 @@
-# Rise & Read -  ✨ A Simple and Minimalist Quote Website ✨
+# ✨Rise & Read✨ - A Simple and Minimalist Quote Website 
 **Rise & Read** is a static HTML webpage that displays a new quote every time you refresh the page. It has 200 quotes in its quote bank, so you will *almost* always get a new quote! Its one of the best ways to start your day off!
 ## Live Demo -
 Visit [this website](https://aaravmhaisalkar.github.io/Quote-Website/)!
